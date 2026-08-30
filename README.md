@@ -1,4 +1,4 @@
-## Hello, I'm a Full-Stack Aspiring Software Engineer
+## Hello, I'm an aspiring Full-Stack Software Engineer
 
 I am a passionate developer bridging the gap between software engineering and finance, specializing in scalable enterprise solutions and modern web applications.
 
