@@ -1,6 +1,22 @@
-# About Me:
-I’m currently working on<br>Scalable enterprise web applications, RESTful APIs, and containerized systems using Laravel, Vue.js, and Docker<br> I’m looking to collaborate on<br>Open-source Web3/Blockchain initiatives, full-stack web platforms, and API integrations<br> I’m looking for help with<br>Advanced cloud-native microservices architecture and CI/CD deployment pipelines<br> I’m currently learningTypeScript, Next.js, and event-driven architecture using WebSockets <br> Ask me about<br>Full-Stack Web Architecture, CodeIgniter, Laravel, Vue.js, Database Optimization, and Payment Gateway Integration, Python, Machine Learning<br> <b>Fun fact</b><br>I bridge software engineering with finance, I'm a Civil Service Professional Passer and TESDA Certified Bookkeeper!
+## Hello, I'm a Full-Stack Aspiring Software Engineer
 
+I am a passionate developer bridging the gap between software engineering and finance, specializing in scalable enterprise solutions and modern web applications.
+
+### What I'm Up To
+
+- **Currently working on:** Scalable enterprise web applications, RESTful APIs, and containerized systems using **Laravel**, **Vue.js**, and **Docker**.
+- **Looking to collaborate on:** Open-source Web3/Blockchain initiatives, full-stack web platforms, and complex API integrations.
+- **Looking for help with:** Advanced cloud-native microservices architecture and CI/CD deployment pipelines.
+- **Currently learning:** **TypeScript**, **Next.js**, and event-driven architecture using WebSockets.
+
+### Expertise & Background
+
+- **Ask me about:** Full-Stack Web Architecture, CodeIgniter, Laravel, Vue.js, Database Optimization, Payment Gateway Integration, Python, and Machine Learning.
+- **Fun fact:** Alongside software development, I have a strong background in finance—I am a Civil Service Professional Passer and a TESDA Certified Bookkeeper!
+
+---
+
+*Feel free to reach out if you'd like to collaborate on a project or discuss tech and architecture!*
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/theonlyjancee) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/theonlyjancee) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/janceeabonita) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Mediocre_Simple_2201) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@theonlyjancee) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abonita.jancee@gmail.com) 
