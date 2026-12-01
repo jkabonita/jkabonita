@@ -21,11 +21,49 @@ I build practical web applications for campus services, education, student gover
 - **[EcoPrint](https://jancee.vercel.app/projects.html?project=ecoprint)** — IoT-enabled reverse-vending prototype connecting computer-vision bottle recognition, recycling rewards, and a web platform. [GitHub](https://github.com/jkabonita/EcoPrint-RVM-WebApp)
 - **[Sangguniang Kabataan Management System](https://jancee.vercel.app/projects.html?project=sk-management)** — Digital workflows for youth-council administration, finance, and records. [GitHub](https://github.com/jkabonita/Sangguniang-Kabataan-Management-System)
 
-## Experience & leadership
+## Professional experience
 
-- **Lead Institutional Systems Developer** — CSPC Student Affairs and Services
-- **Software Engineer Intern** — Wizzard Technologies
-- **Multimedia Design and Technical Director Officer** — CSPC Supreme Student Council
+- **Lead Institutional Systems Developer** — [CSPC Student Affairs and Services](https://jancee.vercel.app/experience.html)
+- **Software Engineer Intern** — [Wizzard Technologies](https://jancee.vercel.app/experience.html)
+
+## Leadership & public service
+
+### Student government — CSPC Supreme Student Council
+
+- **Assistant Public Relations Officer – Technical Director Officer** · Jul 2025–Jul 4, 2026 — Coordinated technical preparation, workstations, campus networks, and live-event multimedia systems for council activities, including ULAYAW 2026.
+- **Assistant Public Relations Officer – Multimedia and Design** · Jul 31, 2024–Jul 31, 2025 — Created campaign identities, publication materials, and event visuals for MULAT 2025, YNA-NAKIT, advocacy campaigns, and council publications.
+- **Officer recognition** — Received a Certificate of Commendation at ORGOLYO 2025 for student-council service.
+- [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-ssc)
+
+### Computing community — JPCS CSPC Chapter
+
+- **Committee Director for Professional Development Projects** · Jul 2025–Jul 4, 2026 — Coordinated professional-development projects and technical preparation that supported practical learning for computing students.
+- **Vice-President for Internal Affairs** · Jun 9, 2024–Jun 9, 2025 — Coordinated internal teams and event logistics for the 13th Bicol Youth Congress in Information Technology.
+- **Director for Projects** · Jul 31, 2023–Jun 8, 2024 — Built and supported automated scoring and tabulation tools for campus competitions and live events.
+- **Committee on Professional Development Projects** · Apr 30–Aug 30, 2023 — Supported chapter projects, professional-development activities, and technical preparation for student learning events.
+- **Head Tabulator – Institutional Pageants** — Led score consolidation and result checks using the JPCS Tabulation System, preparing accurate tallies for event organizers.
+- **Congress and partnership organizing** — Served as head organizer for the 12th and 13th BYCIT; also contributed to the 11th and 14th editions. Helped coordinate committees, technical preparation, and regional partner support. Secured the JPCS–BicolIT.org–DICT Region V BASE BATCH workshop partnership.
+- [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-jpcs)
+
+### Regional technology community — BicolIT.org Inc.
+
+- **Lead Partnership Organizer & CSPC Campus Representative** · Jul 2024–Dec 2025 — Led CSPC–BicolIT.org campus-community collaboration, represented CSPC at regional activities, and supported the Bicol Blockchain Conference 2024 and BYCIT partnerships.
+- [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-bicolit)
+
+### Arts & multimedia — CSPC Creative Arts and Multimedia Society
+
+- **Digital Marketing Head** · Jul 31, 2024–Aug 23, 2025 — Led social-media planning and publishing across Meta, YouTube, and TikTok; tracked content performance to guide promotion decisions.
+- [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-cams)
+
+### Student advocacy — The Mayari Project
+
+- **Committee on Productions and Technical** · Sep 30, 2023–Oct 30, 2024 — Supported production planning and technical preparation for student advocacy activities and events.
+- [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-mayari)
+
+### Local youth public service — Sangguniang Kabataan
+
+- **Appointed Treasurer**, Barangay San Miguel, Bato, Camarines Sur · Apr 2025–Dec 2026 — Appointed Apr 10, 2025; supported youth public service and treasury recordkeeping. Completed SK Mandatory Training and TESDA Basic Bookkeeping Course for SK Treasurers.
+- [Public-service documentation](https://jancee.vercel.app/experience.html#public-service)
 
 ## Areas of focus
 
