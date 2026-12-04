@@ -1,30 +1,109 @@
-# Hi, I'm Jancee Kenn Abonita 👋
+# Hi, I'm Jancee Kenn E. Abonita 👋
 
-### Junior Full-Stack Software Engineer
+### Junior Software Developer · Full-Stack, Applied AI & IoT
 
-I build practical web applications for campus services, education, student governance, and operations. My work spans backend development, REST APIs, authentication, relational data, reporting, frontend experiences, testing, and deployment—with project experience in PHP, JavaScript, TypeScript, and Python.
+I'm a 2026 Bachelor of Science in Information Technology graduate from Camarines Sur Polytechnic Colleges and a Dean's Lister, based in Pasay City, Metro Manila, Philippines. I build production web platforms and edge machine learning solutions for campus services, education, student governance, and community operations.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-ff9673?style=for-the-badge&logo=vercel&logoColor=white)](https://jancee.vercel.app) [![Résumé](https://img.shields.io/badge/Resume-Download-272a25?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://jancee.vercel.app/Jancee-Kenn-E-Abonita-Resume.pdf)
+My work includes backend development, REST APIs, authentication, relational databases, payment integrations, frontend experiences, computer vision, and Raspberry Pi hardware integration.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20site-ff9673?style=for-the-badge&logo=vercel&logoColor=white)](https://jancee.vercel.app) [![Résumé](https://img.shields.io/badge/Resume-Download%20PDF-272a25?style=for-the-badge)](https://github.com/jkabonita/jkabonita/raw/refs/heads/main/assets/resume/Jancee-Kenn-E-Abonita-Resume.pdf)
+
+[Download my résumé (PDF)](https://github.com/jkabonita/jkabonita/raw/refs/heads/main/assets/resume/Jancee-Kenn-E-Abonita-Resume.pdf) · [LinkedIn](https://linkedin.com/in/janceeabonita) · [Email](mailto:abonita.jancee@gmail.com)
 
 ## At a glance
 
-- **15,000+ students served** through DEJAVOTE, an institutional campus-election platform.
-- **99.9% election-period uptime** highlighted in the DEJAVOTE case study.
-- **25% faster LMS queries** and **35% lower CPU and memory use** highlighted in my Wizzard Technologies experience.
-- **40% faster payment reconciliation** highlighted in the PRODAXSYS case study.
+- **15,000+ students served** through DEJAVOTE, CSPC's official campus-election platform.
+- **40% lower peak election-day CPU and RAM use** through Docker, Nginx reverse-proxy caching, and Linux tuning.
+- **25% faster LMS queries** through MySQL/PostgreSQL query refactoring and index tuning at Wizzard Technologies.
+- **160+ commits and 50+ pre-staging API defects resolved** across 486 internship hours.
+- **40% faster payment reconciliation** through PRODAXSYS payment integration.
 
 ## Featured projects
 
-- **[DEJAVOTE](https://jancee.vercel.app/projects.html?project=dejavote)** — Official CSPC student-voting system with institutional Google sign-in, eligibility-aware ballots, election administration, and results reporting. [GitHub](https://github.com/jkabonita/DIGIVote)
-- **[PRODAXSYS](https://jancee.vercel.app/projects.html?project=prodaxsys)** — Sales, inventory, and QR vehicle-pass workflows for CSPC Production and Auxiliary Services. [GitHub](https://github.com/jkabonita/CSPC---Production-and-Auxiliary-Services)
-- **[MASROPLAN](https://jancee.vercel.app/projects.html?project=masroplan)** — Clinical rotation and duty-scheduling system for the CSPC College of Health Sciences. [GitHub](https://github.com/jkabonita/CSPC-CHS-Scheduling-System)
-- **[EcoPrint](https://jancee.vercel.app/projects.html?project=ecoprint)** — IoT-enabled reverse-vending prototype connecting computer-vision bottle recognition, recycling rewards, and a web platform. [GitHub](https://github.com/jkabonita/EcoPrint-RVM-WebApp)
-- **[Sangguniang Kabataan Management System](https://jancee.vercel.app/projects.html?project=sk-management)** — Digital workflows for youth-council administration, finance, and records. [GitHub](https://github.com/jkabonita/Sangguniang-Kabataan-Management-System)
+### EcoPrint — AI recycling & campus printing
+
+[![EcoPrint application screenshot: Campus printing dashboard with recycling activity, print logs, and credit tracking.](assets/projects/ecoprint.webp)](https://jancee.vercel.app/projects.html?project=ecoprint)
+
+Built real-time YOLOv8/OpenCV bottle sorting on Raspberry Pi, linking student IDs through RFID/NFC to free campus print credits.
+
+**Built with:** Python · YOLOv8 · OpenCV · Raspberry Pi · RFID/NFC · CodeIgniter\
+[Case study](https://jancee.vercel.app/projects.html?project=ecoprint) · [Source code](https://github.com/jkabonita/EcoPrint-RVM-WebApp)
+
+### DEJAVOTE — CSPC official voting system
+
+[![DEJAVOTE application screenshot: Campus election portal with election status and institutional Google sign-in.](assets/projects/dejavote.webp)](https://jancee.vercel.app/projects.html?project=dejavote)
+
+Built secure campus elections for 15,000+ students with institutional Firebase Authentication, voter eligibility checks, OTP verification, and duplicate-vote prevention.
+
+**Built with:** Laravel 12 · PHP · Blade · Alpine.js · Firebase Auth\
+[Case study](https://jancee.vercel.app/projects.html?project=dejavote) · [Source code](https://github.com/jkabonita/DIGIVote)
+
+### PRODAXSYS — Production & auxiliary services
+
+[![PRODAXSYS application screenshot: Administration dashboard for sales, inventory, and vehicle-pass operations.](assets/projects/prodaxsys.webp)](https://jancee.vercel.app/projects.html?project=prodaxsys)
+
+Integrated PayMongo GCash payments with POS, inventory, and QR/OCR vehicle-pass workflows, reducing payment reconciliation time by 40%.
+
+**Built with:** CodeIgniter · PHP · MySQL · Docker · PayMongo · QR/OCR\
+[Case study](https://jancee.vercel.app/projects.html?project=prodaxsys) · [Source code](https://github.com/jkabonita/CSPC---Production-and-Auxiliary-Services)
+
+### MASROPLAN — Clinical duty & rotation management
+
+[![MASROPLAN application screenshot: Clinical duty and rotation calendar with course, section, and instructor filters.](assets/projects/masroplan.webp)](https://jancee.vercel.app/projects.html?project=masroplan)
+
+Built a scheduling platform for clinical rotations, instructor assignments, attendance, and duty updates at the CSPC College of Health Sciences.
+
+**Built with:** PHP · CodeIgniter · MySQL\
+[Case study](https://jancee.vercel.app/projects.html?project=masroplan) · [Source code](https://github.com/jkabonita/CSPC-CHS-Scheduling-System)
+
+### GRAMATECHA — Filipino learning platform
+
+[![GRAMATECHA application screenshot: Filipino learning platform homepage with lessons, videos, and quizzes.](assets/projects/gramatecha.webp)](https://jancee.vercel.app/projects.html?project=gramatecha)
+
+Built a learning platform for CBSUA Pili Campus with reading materials, video lessons, and quizzes.
+
+**Built with:** Laravel · TypeScript · Vue.js\
+[Case study](https://jancee.vercel.app/projects.html?project=gramatecha) · [Source code](https://github.com/jkabonita/Gramatecha)
+
+### SSC Website — Student council information & administration
+
+[![SSC Website application screenshot: Student council homepage with officer, document, and event navigation.](assets/projects/ssc-website.webp)](https://jancee.vercel.app/projects.html?project=ssc-website)
+
+Built the CSPC Supreme Student Council website with public council information, document management, PDF reporting, and attendance-portal access.
+
+**Built with:** PHP · JavaScript · MySQL\
+[Case study](https://jancee.vercel.app/projects.html?project=ssc-website) · [Source code](https://github.com/jkabonita/SSC-Website-Vanilla)
+
+## More projects
+
+- **[Buyo Leaf Classifier](https://jancee.vercel.app/projects.html?project=buyo-leaf)** — Python/PyTorch/OpenCV vision system that grades betel leaves A–E by size, color, and defects and controls a rotating sorting bin. [Source code](https://github.com/jkabonita/Buyo-Leaf-Classifier)
+- **[Sangguniang Kabataan Management System](https://jancee.vercel.app/projects.html?project=sk-management)** — Youth profiling, CBYDP/ABYIP budgets, and inventory workflows with role-based access and FastAPI/PaddleOCR document extraction. [Source code](https://github.com/jkabonita/Sangguniang-Kabataan-Management-System)
+- **[MTK Unlock Toolkit](https://jancee.vercel.app/projects.html?project=mtk-toolkit)** — Community-based MediaTek tooling with Python CLI and PySide6 GUI entry points. Credits to the upstream MTKClient authors. [Source code](https://github.com/jkabonita/mtk-unlock-tool-version-2.0)
 
 ## Professional experience
 
-- **Lead Institutional Systems Developer** — [CSPC Student Affairs and Services](https://jancee.vercel.app/experience.html)
-- **Software Engineer Intern** — [Wizzard Technologies](https://jancee.vercel.app/experience.html)
+### Software Engineer Intern · Wizzard Technologies Inc.
+
+**Mar–Apr 2026 · Pasig City**
+
+- Launched the Marikina Polytechnic College LMS and core CIS admin modules across development, staging, and production on Linux VPS/cloud infrastructure, shipping 160+ commits in Agile Scrum sprints.
+- Improved LMS responsiveness and database query execution by 25% through MySQL/PostgreSQL query refactoring and index tuning.
+- Resolved 50+ pre-staging API defects across 486 OJT hours using reproducible Postman test suites and cross-functional debugging.
+
+### Lead Developer (Part-Time) · CSPC Student Affairs and Services
+
+**Aug 2024–Jul 2026**
+
+- Built and deployed DEJAVOTE for 15,000+ students with real-time turnout tracking, institutional authentication, and automated voter eligibility validation.
+- Reduced peak election-day CPU and RAM use by 40% with Docker, Nginx reverse-proxy caching, and Linux resource tuning.
+- Protected ballot integrity with OTP verification, atomic database locks, and encrypted audit logs, with zero security or duplicate-vote incidents.
+
+[Experience documentation](https://jancee.vercel.app/experience.html)
+
+## Education
+
+**Bachelor of Science in Information Technology** · Aug 2022–Jul 2026\
+Camarines Sur Polytechnic Colleges · Dean's Lister
 
 ## Leadership & public service
 
@@ -32,7 +111,7 @@ I build practical web applications for campus services, education, student gover
 
 - **Assistant Public Relations Officer – Technical Director Officer** · Jul 2025–Jul 4, 2026 — Coordinated technical preparation, workstations, campus networks, and live-event multimedia systems for council activities, including ULAYAW 2026.
 - **Assistant Public Relations Officer – Multimedia and Design** · Jul 31, 2024–Jul 31, 2025 — Created campaign identities, publication materials, and event visuals for MULAT 2025, YNA-NAKIT, advocacy campaigns, and council publications.
-- **Officer recognition** — Received a Certificate of Commendation at ORGOLYO 2025 for student-council service.
+- **Officer recognition** — Earned ORGOLYO 2025 and 2026 commendations for student-council service.
 - [Leadership documentation](https://jancee.vercel.app/experience.html#leadership-ssc)
 
 ### Computing community — JPCS CSPC Chapter
@@ -62,7 +141,7 @@ I build practical web applications for campus services, education, student gover
 
 ### Local youth public service — Sangguniang Kabataan
 
-- **Appointed Treasurer**, Barangay San Miguel, Bato, Camarines Sur · Apr 2025–Dec 2026 — Appointed Apr 10, 2025; supported youth public service and treasury recordkeeping. Completed SK Mandatory Training and TESDA Basic Bookkeeping Course for SK Treasurers.
+- **Appointed Treasurer**, Barangay San Miguel, Bato, Camarines Sur · Apr 2025–Present (term through Dec 2026) — Appointed Apr 10, 2025; administer approved youth-program budgets and maintain treasury records. Completed SK Mandatory Training and TESDA Basic Bookkeeping Course for SK Treasurers.
 - [Public-service documentation](https://jancee.vercel.app/experience.html#public-service)
 
 ## Areas of focus
@@ -75,23 +154,13 @@ Full-stack application development · secure authentication and access control �
 
 ## Tech stack
 
-**Languages**  
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-
-**Web frameworks & frontend libraries**  
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=%2300DC82) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-
-**Python, data & machine learning**  
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue)
-
-**Mobile development**  
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-
-**Databases**  
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-**Cloud, DevOps & developer tools**  
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=%2300C7B7) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| Languages & web frameworks | PHP, Laravel, CodeIgniter, JavaScript, TypeScript, React, Node.js, Vue.js, Livewire, Alpine.js, Python, FastAPI, Django, Flask, C++, SQL, HTML5, CSS3, Tailwind CSS, Bootstrap |
+| Mobile development | React Native, Flutter, Android Studio, Kotlin, Firebase SDK, Mobile REST APIs |
+| Databases, APIs & security | MySQL, PostgreSQL, Microsoft SQL Server, Redis, SQLite, SQL query tuning, indexing, REST APIs, webhooks, PayMongo API, OAuth 2.0, Firebase Authentication, role-based access control, OCR |
+| Cloud, DevOps & tools | Docker, Linux, Nginx, cPanel, Cloud VPS, Google Cloud Platform, Vercel, Netlify, Firebase Hosting, Git, GitHub Actions, CI/CD, pytest, Jest, Vite, Postman, Claude Code |
+| Machine learning & IoT | PyTorch, TensorFlow Lite, YOLOv8, OpenCV, Raspberry Pi, Arduino, RFID, NFC, ultrasonic sensors, GPIO, servo control |
 
 ## GitHub stats
 
