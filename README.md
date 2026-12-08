@@ -1,4 +1,4 @@
-# Hi, I'm Jancee Kenn E. Abonita 👋
+# Hi, I'm Jancee Kenn E. Abonita 
 
 ### Junior Software Developer · Full-Stack, Applied AI & IoT
 
