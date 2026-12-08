@@ -44,4 +44,3 @@
 **Bachelor of Science in Information Technology**, Camarines Sur Polytechnic Colleges | Class of 2026 | Dean's Lister
 
 [Visit my portfolio](https://jancee.vercel.app) for project case studies, experience, credentials, and contact information.
-
