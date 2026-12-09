@@ -8,10 +8,10 @@
 
 ## Selected work
 
-- **[DEJAVOTE — CSPC campus election platform](https://jancee.vercel.app/projects/dejavote):** Built and deployed a campus election platform for CSPC Student Affairs and Services, with institutional authentication, voter eligibility checks, OTP verification, and election reporting for a community of 15,000+ students.
+- **[DEJAVOTE — CSPC campus election platform](https://jancee.vercel.app/projects/dejavote):** **Client:** CSPC - Student Affairs and Services. Built and deployed a campus election platform for CSPC Student Affairs and Services, with institutional authentication, voter eligibility checks, OTP verification, and election reporting for a community of 15,000+ students.
 - **Wizzard Technologies:** Helped launch LMS and College Information System modules for Marikina Polytechnic College. Improved database query performance by 25% and resolved 50+ pre-staging API defects.
-- **[EcoPrint — computer vision and IoT recycling](https://jancee.vercel.app/projects/ecoprint):** Connected YOLOv8 and OpenCV bottle detection on Raspberry Pi hardware to RFID/NFC student identification and campus printing credits.
-- **[PRODAXSYS — CSPC inventory, sales and vehicle-pass system](https://jancee.vercel.app/projects/prodaxsys):** Developed a CodeIgniter 4 and MySQL campus commerce platform with inventory and sales tracking, cashier records, QR vehicle passes, and OCR-assisted document review. Authored the related 2025 BSIT thesis, with Jancee Kenn E. Abonita listed first in the CSPC Library catalog.
+- **[EcoPrint — computer vision and IoT recycling](https://jancee.vercel.app/projects/ecoprint):** **Client:** Camarines Sur Polytechnic Colleges. Connected YOLOv8 and OpenCV bottle detection on Raspberry Pi hardware to RFID/NFC student identification and campus printing credits.
+- **[PRODAXSYS — CSPC inventory, sales and vehicle-pass system](https://jancee.vercel.app/projects/prodaxsys):** **Client:** CSPC - Production and Auxiliary Services. Developed a CodeIgniter 4 and MySQL campus commerce platform with inventory and sales tracking, cashier records, QR vehicle passes, and OCR-assisted document review. Authored the related 2025 BSIT thesis, with Jancee Kenn E. Abonita listed first in the CSPC Library catalog.
 
 [Browse all projects and case studies](https://jancee.vercel.app/projects)
 
