@@ -11,17 +11,19 @@
 - **[DEJAVOTE — CSPC campus election platform](https://jancee.vercel.app/projects/dejavote):** Built and deployed a campus election platform for CSPC Student Affairs and Services, with institutional authentication, voter eligibility checks, OTP verification, and election reporting for a community of 15,000+ students.
 - **Wizzard Technologies:** Helped launch LMS and College Information System modules for Marikina Polytechnic College. Improved database query performance by 25% and resolved 50+ pre-staging API defects.
 - **[EcoPrint — computer vision and IoT recycling](https://jancee.vercel.app/projects/ecoprint):** Connected YOLOv8 and OpenCV bottle detection on Raspberry Pi hardware to RFID/NFC student identification and campus printing credits.
-- **[PRODAXSYS — CSPC inventory, sales and vehicle-pass system](https://jancee.vercel.app/projects/prodaxsys):** Developed a CodeIgniter 4 and MySQL campus commerce platform with inventory and sales tracking, cashier records, QR vehicle passes, and OCR-assisted document review. Co-authored the related 2025 BSIT thesis cataloged by CSPC Library.
+- **[PRODAXSYS — CSPC inventory, sales and vehicle-pass system](https://jancee.vercel.app/projects/prodaxsys):** Developed a CodeIgniter 4 and MySQL campus commerce platform with inventory and sales tracking, cashier records, QR vehicle passes, and OCR-assisted document review. Authored the related 2025 BSIT thesis, with Jancee Kenn E. Abonita listed first in the CSPC Library catalog.
 
 [Browse all projects and case studies](https://jancee.vercel.app/projects)
 
 ## PRODAXSYS academic reference
 
+**Thesis author:** Jancee Kenn E. Abonita, listed first and under the CSPC Library catalog's **By** entry. **Additional authors:** Kathleen Tess I. Hugo and Julian Paul M. Padua.
+
 Abonita, J. K. E., Hugo, K. T. I., & Padua, J. P. M. (2025). *Web-based management system for CSPC's production and auxiliary services with inventory and sales tracking* [Unpublished undergraduate thesis, BS Information Technology, Camarines Sur Polytechnic Colleges].
 
 **CSPC Learning Resources and Development Unit · CSPC Library:** Main Library, Undergraduate Thesis Section; 237 leaves; call number **UTH BSIT A154w 2025**; catalog record **33022**. The catalog abstract describes centralized campus ordering, inventory and sales tracking, vehicle-pass applications, payment processing, and reporting developed using Agile Scrum.
 
-[CSPC Library catalog record](https://library.cspc.edu.ph/cgi-bin/koha/opac-detail.pl?biblionumber=33022) · [MARC metadata](https://library.cspc.edu.ph/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=33022) · [ISBD citation](https://library.cspc.edu.ph/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=33022)
+[Thesis Record (CSPC Library)](https://library.cspc.edu.ph/cgi-bin/koha/opac-detail.pl?biblionumber=33022) · [MARC metadata](https://library.cspc.edu.ph/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=33022) · [ISBD citation](https://library.cspc.edu.ph/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=33022)
 
 [PRODAXSYS case study and academic reference](https://jancee.vercel.app/projects/prodaxsys#academic-reference) · [PRODAXSYS source code](https://github.com/jkabonita/CSPC---Production-and-Auxiliary-Services)
 
