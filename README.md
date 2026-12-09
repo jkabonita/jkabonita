@@ -1,19 +1,29 @@
-# Jancee Kenn Escuro Abonita
+# Jancee Kenn Escuro Abonita | Software Developer
 
-### Junior Software Developer | Full-Stack, Applied AI and IoT
+### Junior Software Developer in Metro Manila, Philippines | Full-Stack, Applied AI and IoT
 
-2026 BS Information Technology graduate and Dean's Lister at Camarines Sur Polytechnic Colleges, based in Pasay City, Metro Manila. I build production web platforms and applied machine learning systems for education, campus services, student governance, and community operations.
+2026 BS Information Technology graduate and Dean's Lister at Camarines Sur Polytechnic Colleges, based in Pasay City, Metro Manila. I build PHP, Laravel, CodeIgniter, JavaScript, TypeScript, and Python applications, with work in full-stack web development, applied AI, computer vision, and IoT for education, campus services, student governance, and community operations.
 
 [Portfolio](https://jancee.vercel.app) | [Projects](https://jancee.vercel.app/projects) | [Experience and leadership](https://jancee.vercel.app/experience) | [Resume](https://github.com/jkabonita/jkabonita/raw/refs/heads/main/assets/resume/Jancee-Kenn-E-Abonita-Resume.pdf) | [LinkedIn](https://linkedin.com/in/janceeabonita) | [Email](mailto:abonita.jancee@gmail.com)
 
 ## Selected work
 
-- **DEJAVOTE:** Built and deployed a campus election platform for CSPC Student Affairs and Services, with institutional authentication, voter eligibility checks, OTP verification, and election reporting for a community of 15,000+ students.
+- **[DEJAVOTE — CSPC campus election platform](https://jancee.vercel.app/projects/dejavote):** Built and deployed a campus election platform for CSPC Student Affairs and Services, with institutional authentication, voter eligibility checks, OTP verification, and election reporting for a community of 15,000+ students.
 - **Wizzard Technologies:** Helped launch LMS and College Information System modules for Marikina Polytechnic College. Improved database query performance by 25% and resolved 50+ pre-staging API defects.
-- **EcoPrint:** Connected YOLOv8 and OpenCV bottle detection on Raspberry Pi hardware to RFID/NFC student identification and campus printing credits.
-- **PRODAXSYS:** Integrated PayMongo payments with point-of-sale, inventory, and QR/OCR vehicle-pass workflows, reducing payment reconciliation time by 40%.
+- **[EcoPrint — computer vision and IoT recycling](https://jancee.vercel.app/projects/ecoprint):** Connected YOLOv8 and OpenCV bottle detection on Raspberry Pi hardware to RFID/NFC student identification and campus printing credits.
+- **[PRODAXSYS — CSPC inventory, sales and vehicle-pass system](https://jancee.vercel.app/projects/prodaxsys):** Developed a CodeIgniter 4 and MySQL campus commerce platform with inventory and sales tracking, cashier records, QR vehicle passes, and OCR-assisted document review. Co-authored the related 2025 BSIT thesis cataloged by CSPC Library.
 
 [Browse all projects and case studies](https://jancee.vercel.app/projects)
+
+## PRODAXSYS academic reference
+
+Abonita, J. K. E., Hugo, K. T. I., & Padua, J. P. M. (2025). *Web-based management system for CSPC's production and auxiliary services with inventory and sales tracking* [Unpublished undergraduate thesis, BS Information Technology, Camarines Sur Polytechnic Colleges].
+
+**CSPC Learning Resources and Development Unit · CSPC Library:** Main Library, Undergraduate Thesis Section; 237 leaves; call number **UTH BSIT A154w 2025**; catalog record **33022**. The catalog abstract describes centralized campus ordering, inventory and sales tracking, vehicle-pass applications, payment processing, and reporting developed using Agile Scrum.
+
+[CSPC Library catalog record](https://library.cspc.edu.ph/cgi-bin/koha/opac-detail.pl?biblionumber=33022) · [MARC metadata](https://library.cspc.edu.ph/cgi-bin/koha/opac-MARCdetail.pl?biblionumber=33022) · [ISBD citation](https://library.cspc.edu.ph/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=33022)
+
+[PRODAXSYS case study and academic reference](https://jancee.vercel.app/projects/prodaxsys#academic-reference) · [PRODAXSYS source code](https://github.com/jkabonita/CSPC---Production-and-Auxiliary-Services)
 
 ## Technology
 
