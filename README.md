@@ -2,9 +2,9 @@
 
 **Junior Full-Stack Engineer · PHP, Laravel and SQL · Metro Manila, Philippines**
 
-I build web applications with Laravel, Vue and relational databases. My work includes a campus voting platform, a dashboard covering wages in all 18 Philippine regions and a campus store with size-level inventory.
+As **Lead Technical Programmer** at Camarines Sur Polytechnic Colleges (CSPC), I built DEJAVOTE for campus elections. My other projects include PesoLens, a Philippine public finance dashboard, and PRODAXSYS, a campus store and vehicle-pass system.
 
-[Portfolio](https://jancee.vercel.app/) · [10 project case studies](https://jancee.vercel.app/projects) · [Experience](https://jancee.vercel.app/experience) · [LinkedIn](https://www.linkedin.com/in/janceeabonita) · [Email me](mailto:abonita.jancee@gmail.com)
+[Portfolio](https://jancee.vercel.app/) · [10 project case studies](https://jancee.vercel.app/projects) · [Experience](https://jancee.vercel.app/experience#contributions) · [Achievements and certificates](https://jancee.vercel.app/experience#achievements) · [LinkedIn](https://www.linkedin.com/in/janceeabonita) · [Email me](mailto:abonita.jancee@gmail.com)
 
 ## Selected projects
 
@@ -18,7 +18,7 @@ I build web applications with Laravel, Vue and relational databases. My work inc
 
 ### DEJAVOTE · Campus elections
 
-I led development of the **Laravel** election platform for Student Affairs and Services at Camarines Sur Polytechnic Colleges (CSPC). Students review college-specific ballots before submitting. Organizers can import enrollment records, track distinct voters and export PDF or CSV reports. The campus community was about 15,000 students. Turnout is measured separately for each election.
+I built enrollment imports and ballot review in **Laravel** for CSPC Student Affairs and Services. Each student sees the ballot for their college. Organizers can import enrollment records, track distinct voters and export PDF or CSV reports. The campus community was about 15,000 students. Turnout is measured separately for each election.
 
 [Wasmer demo](https://dejavote.wasmer.app/) · [Source](https://github.com/jkabonita/DIGIVote#readme) · [Case study](https://jancee.vercel.app/projects/dejavote) · [Design and limitations](https://github.com/jkabonita/DIGIVote/blob/main/docs/architecture.md)
 
@@ -40,13 +40,25 @@ I built the **Vue 3 and TypeScript** interface and **Laravel** backend for Centr
 
 [Source](https://github.com/jkabonita/Gramatecha#readme) · [Case study and screenshots](https://jancee.vercel.app/projects/gramatecha)
 
-## Engineering experience
+## Software engineering experience
 
-- **Web Application Developer, CBSUA Pili Campus** · July to October 2026. Delivered GRAMATECHA with Inertia, Vue and Laravel.
-- **Lead Developer, CSPC Student Affairs and Services** · August 2024 to July 2026. Led DEJAVOTE development and supported campus elections.
-- **Software Engineer Intern, Wizzard Technologies Inc.** · March to April 2026. Worked on learning and college information systems, database queries, API tests and deployments.
+| Dates | Position and organization |
+| --- | --- |
+| Jul 2026 – Oct 2026 | [**Web Application Developer**](https://jancee.vercel.app/experience#web-application-developer-cbsua) · Central Bicol State University of Agriculture, Pili Campus · Part-time |
+| Aug 2024 – Jul 2026 | [**Lead Technical Programmer**](https://jancee.vercel.app/experience#lead-technical-programmer-sas) · Camarines Sur Polytechnic Colleges, Student Affairs and Services · Part-time |
+| Mar 2026 – Apr 2026 | [**Software Engineer Intern**](https://jancee.vercel.app/experience#software-engineer-intern) · Wizzard Technologies Inc. · 486 hours |
 
-I earned a BS in Information Technology from Camarines Sur Polytechnic Colleges in 2026 and was a Dean’s Lister. My [experience and credentials](https://jancee.vercel.app/experience) include student council and JPCS leadership.
+At Wizzard, I worked on learning and college information systems for Marikina Polytechnic College. I tuned MySQL and PostgreSQL queries and used Postman to resolve more than 50 API integration issues.
+
+## Achievements and education
+
+- **Nov 10, 2026** · [JavaScript Essentials 1 & 2](https://jancee.vercel.app/experience#certificate-cisco-javascript-2026), Cisco Networking Academy badge record.
+- **Aug 7, 2026** · [Certificate of Appreciation](https://jancee.vercel.app/experience#certificate-gramatecha-programmer) from CBSUA for programming GRAMATECHA for Grade 9 Filipino classes.
+- **Class of 2026** · [BS in Information Technology](https://jancee.vercel.app/experience#education), Camarines Sur Polytechnic Colleges. Dean’s Lister and recipient of the Technology Development Leadership Award.
+- **2025 and 2026** · Our [JPCS CSPC chapter](https://jancee.vercel.app/experience#jpcs-recognition-title) received the Innovative Infrastructure Development Award for the 13th and 14th Bicol Youth Congress in Information Technology.
+- **Dec 22, 2025** · [Municipal recognition](https://jancee.vercel.app/experience#certificate-civil-service-recognition) from Bato, Camarines Sur, for passing the Civil Service Commission’s Career Service Examination.
+
+[Student leadership](https://jancee.vercel.app/experience#leadership) · [Public service](https://jancee.vercel.app/experience#public-service) · [All certificates and recognition](https://jancee.vercel.app/experience#certificates)
 
 ## Connect
 
